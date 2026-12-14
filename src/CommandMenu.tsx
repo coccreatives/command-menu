@@ -12,7 +12,7 @@ const PROJECTS: Project[] = [
   { name: 'DNC London', label: 'Store, Try the Look, 19 section admin', url: 'https://iamchuck.online/works/dnc-london' },
   { name: 'Rolekick', label: 'AI HR platform, end to end UX', url: 'https://iamchuck.online/works/rolekick' },
   { name: 'IAMCHUCK Office', label: 'Internal CRM and automation', url: 'https://iamchuck.online/works/iamchuck-office' },
-  { name: 'BirthdayNaija', label: 'Brand and subscription platform', url: 'https://iamchuck.online/works/birthdaynaija' },
+  { name: 'BirthdayNaija', label: 'Brand and subscription platform', url: 'https://iamchuck.online/works/birthday-naija' },
 ]
 
 const ASK: { q: string; a: string }[] = [
