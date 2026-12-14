@@ -51,7 +51,7 @@ export default function App() {
         </button>
 
         <p style={{ marginTop: 44, fontSize: 13, color: 'hsl(var(--muted))' }}>
-          React · TypeScript · cmdk · Tailwind — <a href="https://iamchuck.online" style={{ color: 'hsl(var(--text))', textDecoration: 'none', borderBottom: '1px solid hsl(var(--border))' }}>iamchuck.online</a>
+          React · TypeScript · cmdk · Tailwind · <a href="https://iamchuck.online" style={{ color: 'hsl(var(--text))', textDecoration: 'none', borderBottom: '1px solid hsl(var(--border))' }}>iamchuck.online</a>
         </p>
       </main>
 
